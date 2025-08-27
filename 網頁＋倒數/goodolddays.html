@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Old Days</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 啟用 Inter 字體，讓文字更美觀 */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* 自定義滾動條樣式 */
+        .lyrics-box::-webkit-scrollbar {
+            width: 8px;
+        }
+        .lyrics-box::-webkit-scrollbar-track {
+            background: #2a2a2a;
+            border-radius: 10px;
+        }
+        .lyrics-box::-webkit-scrollbar-thumb {
+            background: #555;
+            border-radius: 10px;
+        }
+        .lyrics-box::-webkit-scrollbar-thumb:hover {
+            background: #777;
+        }
+        /* 在小螢幕上調整音頻播放器的外觀 */
+        @media (max-width: 640px) {
+            audio {
+                width: calc(100% - 20px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200 flex flex-col items-center justify-center min-h-screen p-4">
+
+    <!-- 主容器，使用 Flexbox 居中並添加陰影 -->
+    <div class="container bg-gray-800 p-8 md:p-12 rounded-2xl shadow-2xl max-w-2xl w-full flex flex-col items-center space-y-8">
+        
+        <!-- 歌曲標題 -->
+        <h1 class="text-4xl md:text-5xl font-extrabold text-purple-400">
+            🎵 Good Old Days 🎵
+        </h1>
+        
+        <!-- 新增副標題 -->
+        <p class="text-xl md:text-2xl font-medium text-gray-400 -mt-4">
+            For 722 reunion
+        </p>
+
+        <!-- 音頻播放器 -->
+        <audio controls class="w-full max-w-lg rounded-full shadow-lg">
+            <source src="audio/good_old_days.mp3" type="audio/mpeg">
+            您的瀏覽器不支援此音訊播放。
+        </audio>
+        
+        <!-- 歌詞顯示區 -->
+        <div class="lyrics-box bg-gray-700 text-gray-100 p-6 rounded-xl text-left leading-relaxed w-full max-h-96 overflow-y-auto shadow-inner">
+            <pre class="whitespace-pre-wrap text-base md:text-lg">
+**Verse 1**
+
+Back in the halls where the laughter would stay,
+We chased the sun and the night turned to day.
+Records were spinning, our hearts set ablaze,
+Living forever in those good old days.
+
+**Chorus**
+
+Oh, the memories never fade,
+Friends like fire in the shade.
+We were young, wild, unafraid,
+In the good old days we made.
+
+**Verse 2**
+
+Dreams in our eyes and the world in our hands,
+Writing our stories on shifting sands.
+Time moves on but the bond remains,
+Love still lingers in those old refrains.
+
+**Chorus**
+
+Oh, the memories never fade,
+Friends like fire in the shade.
+We were young, wild, unafraid,
+In the good old days we made.
+
+**Bridge**
+
+We raise a glass for the ones who’ve gone,
+Their voices echo in every song.
+Through the years, though the time may fade,
+In our hearts their laughter stays.
+
+**Final Chorus**
+
+Oh, the memories never fade,
+Friends like fire in the shade.
+We were young, wild, unafraid,
+In the good old days we made.
+            </pre>
+        </div>
+    </div>
+</body>
+</html>
